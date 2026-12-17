@@ -22,4 +22,10 @@ Here are some ideas to get you started:
   - Data centric AI: LLM data selection
   - Optimization: optimization landscape, training dynamics
 
+Some useful links:
+- [Ray-Daily-Paper](https://0917ray.github.io/Daily-Paper/)
+- [Paper-Reading](https://0917ray.github.io/Ray-Paper-Reading/)
+- [Awesome TTA Papers](https://0917ray.github.io/Awesome-Test-Time-Adaptation/)
+
+
 ![](https://github-readme-stats.vercel.app/api?username=0917Ray&theme=tokyonight&card_width=800)
